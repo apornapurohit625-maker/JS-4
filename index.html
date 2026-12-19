@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./responsive.css">
+</head>
+<body>
+
+  <button id="modeBtn">🌙</button>
+
+  <div class="card">
+    <h2>QR Code Generator</h2>
+    <p>Add Content</p>
+
+    <div class="row">
+      <input type="text" id="myText" placeholder="Type something...">
+      <button id="genBtn">Generate</button>
+    </div>
+
+    <div class="qr-box">
+      <img id="qrImg" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=Hello">
+    </div>
+  </div>
+
+  <script src="apps.js"></script>
+</body>
+</html>

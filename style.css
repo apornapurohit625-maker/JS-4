@@ -1,0 +1,103 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+body{
+  background: #f2f2f2;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: 0.3s;
+}
+
+#modeBtn{
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+  background: #ffeb3b;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+}
+
+/* মাঝখানের বক্স */
+.card{
+  background: white;
+  width: 340px;
+  padding: 25px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+.card h2{
+  margin-bottom: 5px;
+}
+.card p{
+  color: #666;
+  margin-bottom: 18px;
+}
+.row{
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+input{
+  flex: 1;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+#genBtn{
+  padding: 10px 15px;
+  font-size: 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: black;
+  color: white;
+}
+.qr-box{
+  background: #fafafa;
+  padding: 15px;
+  border: 1px dashed #ccc;
+  border-radius: 8px;
+}
+#qrImg{
+  width: 180px;
+  height: 180px;
+}
+
+/* ডার্ক মুড */
+body.dark{
+  background: #1a1a1a;
+  color: white;
+}
+body.dark .card{
+  background: #2b2b2b;
+}
+body.dark .card p{
+  color: #ccc;
+}
+body.dark input{
+  background: #333;
+  color: white;
+  border-color: #555;
+}
+body.dark .qr-box{
+  background: white;
+}
+body.dark #genBtn{
+  background: white;
+  color: black;
+}
+body.dark #modeBtn{
+  background: white;
+}
